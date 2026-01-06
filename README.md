@@ -81,4 +81,4 @@ This project is open-source and available under the **MIT License**.
 ## 👨‍💻 Author
 Developed by **Rohit Khobare**  
 📧 [rohitkhobare2005@gmail.com.com]  
-🌐 [https://github.com/your-username](https://github.com/RohitKhobare)
+🌐 [https://github.com/RohitKhobare]
